@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <style>
+        body {
+            background-color: #ffb6c1; /* Light pink background */
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+
+        .form-container {
+            max-width: 400px;
+        }
+
+        .field-group {
+            margin-bottom: 10px;
+        }
+
+        label {
+            display: inline-block;
+            margin-bottom: 5px;
+            text-transform: uppercase;
+        }
+
+        /* Matches the specific lowercase/uppercase mix in your image */
+        .lowercase-label {
+            text-transform: none;
+        }
+
+        input[type="text"], 
+        input[type="date"] {
+            width: 200px;
+            border: 1px solid #ccc;
+            padding: 2px;
+        }
+
+        .section-title {
+            margin-top: 20px;
+            margin-bottom: 5px;
+        }
+
+        .radio-group {
+            margin-bottom: 5px;
+        }
+
+        button {
+            margin-top: 15px;
+            padding: 2px 10px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="form-container">
+        <div class="field-group">
+            <label class="lowercase-label">first name:</label>
+            <input type="text" name="fname1">
+        </div>
+
+        <div class="field-group">
+            <label>FIRST NAME</label>
+            <input type="text" name="fname2">
+        </div>
+
+        <div class="field-group">
+            <label>LAST NaME</label>
+            <input type="text" name="lname">
+        </div>
+
+        <div class="field-group">
+            <label>DATE OF BIRTH</label>
+            <input type="date" name="dob">
+        </div>
+
+        <div class="section-title">chose your gender</div>
+        <div class="radio-group">
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">MALE</label>
+        </div>
+        <div class="radio-group">
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">FEMALE</label>
+        </div>
+        <div class="radio-group">
+            <input type="radio" id="other" name="gender" value="other">
+            <label for="other">OTHER</label>
+        </div>
+
+        <div class="section-title">LANGUAGE KNOWN</div>
+        <div class="radio-group">
+            <input type="radio" id="english" name="language" value="english">
+            <label for="english">ENGLISH</label>
+        </div>
+        <div class="radio-group">
+            <input type="radio" id="bengali" name="language" value="bengali">
+            <label for="bengali">BENGALI</label>
+        </div>
+        <div class="radio-group">
+            <input type="radio" id="hindi" name="language" value="hindi">
+            <label for="hindi">HINDI</label>
+        </div>
+
+        <button type="submit">submit</button>
+    </div>
+
+</body>
+</html>
